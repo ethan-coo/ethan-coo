@@ -1,19 +1,15 @@
 {
  "login": "ethan-coo",
- "generated_at": "2026-12-05T14:27:40Z",
- "total": 457,
- "active_days": 76,
- "current_streak": 26,
- "longest_streak": 26,
+ "generated_at": "2026-12-06T14:29:39Z",
+ "total": 459,
+ "active_days": 77,
+ "current_streak": 27,
+ "longest_streak": 27,
  "best_day": {
   "date": "2026-10-01",
   "count": 27
  },
  "monthly": [
-  {
-   "month": "2025-11",
-   "total": 0
-  },
   {
    "month": "2025-12",
    "total": 0
@@ -64,38 +60,10 @@
   },
   {
    "month": "2026-12",
-   "total": 24
+   "total": 26
   }
  ],
  "days": [
-  {
-   "date": "2025-11-30",
-   "count": 0
-  },
-  {
-   "date": "2025-12-01",
-   "count": 0
-  },
-  {
-   "date": "2025-12-02",
-   "count": 0
-  },
-  {
-   "date": "2025-12-03",
-   "count": 0
-  },
-  {
-   "date": "2025-12-04",
-   "count": 0
-  },
-  {
-   "date": "2025-12-05",
-   "count": 0
-  },
-  {
-   "date": "2025-12-06",
-   "count": 0
-  },
   {
    "date": "2025-12-07",
    "count": 0
@@ -1550,6 +1518,10 @@
   },
   {
    "date": "2026-12-05",
+   "count": 2
+  },
+  {
+   "date": "2026-12-06",
    "count": 1
   }
  ]
